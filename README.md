@@ -9,8 +9,10 @@ Daylight saving time dates for 489 time zones and public holidays for 250 countr
 
 ## Packages
 
-- **Python:** `pip install timezoneboard`, see [python](python)
-- **JavaScript and TypeScript:** `npm install timezoneboard`, see [js](js)
+- **Python:** `pip install "git+https://github.com/benobrands/timezoneboard-data#subdirectory=python"`, see [python](python)
+- **JavaScript and TypeScript:** copy the [js](js) folder into your project
+
+They are not on PyPI and npm yet.
 
 Both give the time difference between two places, the next clock change, the public holidays and the hours when two places are both at work.
 

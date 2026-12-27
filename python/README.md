@@ -9,7 +9,7 @@ Time zone differences, daylight saving time dates, shared working hours and publ
 - No dependencies, no account, no network calls
 
 ```
-pip install timezoneboard
+pip install "git+https://github.com/benobrands/timezoneboard-data#subdirectory=python"
 ```
 
 ```python

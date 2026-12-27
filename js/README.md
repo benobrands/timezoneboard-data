@@ -8,9 +8,7 @@ Time zone differences, daylight saving time dates, shared working hours and publ
 - **Public holidays** of 250 countries and territories for 2026 and 2027
 - No dependencies, no account, no network calls
 
-```
-npm install timezoneboard
-```
+Not on npm yet. Copy this folder into your project, then `npm install ./js`.
 
 ```js
 import { difference, nextClockChange, sharedWorkingHours, isHoliday, publicHolidays } from "timezoneboard";

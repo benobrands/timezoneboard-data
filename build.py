@@ -29,5 +29,6 @@ put("python/pyproject.toml", r'^version = ".*"', f'version = "{version}"')
 put("js/package.json", r'"version": ".*?"', f'"version": "{version}"')
 for f in ("README.md", "python/README.md", "js/README.md"):
     p = HERE / f; s = re.sub(r"IANA \d{4}[a-z]+", rules["version"], p.read_text("utf8")); s = re.sub(r"\d+ time zones", f"{len(zones)} time zones", s); p.write_text(re.sub(r"for \d{4} and \d{4}", "for {} and {}".format(*days["years"]), s), "utf8")
-for to in ("python", "js"): shutil.copy(HERE / "LICENSE", HERE / to / "LICENSE")
+for to in ("python", "js"):
+    for f in ("LICENSE", "THIRD-PARTY-LICENSES"): shutil.copy(HERE / f, HERE / to / f)
 print(f"{version}: {len(zones)} time zones ({rules['version']}), {len(days['countries'])} countries, {sum(map(len, days['countries'].values()))} holidays")

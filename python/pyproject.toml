@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Time zone differences, daylight saving time dates, shared working hours and public holidays for 250 countries. No dependencies."
 readme = "README.md"
 license = "MIT"
-license-files = ["LICENSE"]
+license-files = ["LICENSE", "THIRD-PARTY-LICENSES"]
 requires-python = ">=3.9"
 authors = [{name = "Time Zone Board"}]
 keywords = ["timezone", "time zone", "world clock", "daylight saving time", "dst", "public holidays", "working hours", "meeting planner"]
