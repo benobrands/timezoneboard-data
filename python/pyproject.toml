@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timezoneboard"
+version = "1.0.0"
+description = "Time zone differences, daylight saving time dates, shared working hours and public holidays for 250 countries. No dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{name = "Time Zone Board"}]
+keywords = ["timezone", "time zone", "world clock", "daylight saving time", "dst", "public holidays", "working hours", "meeting planner"]
+classifiers = ["Development Status :: 5 - Production/Stable", "Intended Audience :: Developers", "Operating System :: OS Independent", "Programming Language :: Python :: 3", "Topic :: Office/Business :: Scheduling", "Typing :: Typed"]
+
+[project.urls]
+Homepage = "https://timezoneboard.com/"
+Source = "https://github.com/benobrands/timezoneboard-data"
+Issues = "https://github.com/benobrands/timezoneboard-data/issues"
+Data = "https://timezoneboard.com/data"
+"Clock changes 2027" = "https://timezoneboard.com/clock-changes-2027"
+
+[tool.setuptools.package-data]
+timezoneboard = ["data/*.json", "py.typed"]

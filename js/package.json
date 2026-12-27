@@ -1,0 +1,21 @@
+{
+  "name": "timezoneboard",
+  "version": "1.0.0",
+  "description": "Time zone differences, daylight saving time dates, shared working hours and public holidays for 250 countries. No dependencies.",
+  "keywords": ["timezone", "time zone", "world clock", "daylight saving time", "dst", "public holidays", "working hours", "meeting planner"],
+  "homepage": "https://timezoneboard.com/",
+  "repository": {"type": "git", "url": "git+https://github.com/benobrands/timezoneboard-data.git", "directory": "js"},
+  "bugs": "https://github.com/benobrands/timezoneboard-data/issues",
+  "license": "MIT",
+  "author": "Time Zone Board (https://timezoneboard.com/)",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {"types": "./index.d.ts", "import": "./index.mjs", "require": "./index.js"},
+    "./data/*": "./data/*",
+    "./package.json": "./package.json"
+  },
+  "files": ["index.js", "index.mjs", "index.d.ts", "data"],
+  "sideEffects": false,
+  "engines": {"node": ">=16"}
+}
