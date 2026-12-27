@@ -1,4 +1,4 @@
-# timezoneboard
+# Timezoneboard
 
 Time zone differences, daylight saving time dates, shared working hours and public holidays for Python. Made by [Time Zone Board](https://timezoneboard.com/).
 

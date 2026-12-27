@@ -3,7 +3,7 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "timezoneboard"
+name = "Timezoneboard"
 version = "1.0.0"
 description = "Time zone differences, daylight saving time dates, shared working hours and public holidays for 250 countries. No dependencies."
 readme = "README.md"
