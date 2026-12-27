@@ -1,0 +1,17 @@
+# Sends a new version to npm, started by hand on the Actions page. No passwords or keys: npm trusts this file.
+name: npm
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  javascript:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: "24", registry-url: "https://registry.npmjs.org"}
+      - run: npm publish --access public
+        working-directory: js

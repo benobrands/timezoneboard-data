@@ -1,5 +1,5 @@
-# Sends a new version to PyPI and npm when a release is made on GitHub. No passwords or keys: both sites trust this file.
-name: publish
+# Sends a new version to PyPI when a release is made on GitHub. No passwords or keys: PyPI trusts this file.
+name: PyPI
 on:
   release:
     types: [published]
@@ -18,14 +18,3 @@ jobs:
       - run: python -m pip install build && python -m build --outdir dist python
       - uses: pypa/gh-action-pypi-publish@release/v1
         with: {packages-dir: dist}
-  javascript:
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      id-token: write
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: {node-version: "24", registry-url: "https://registry.npmjs.org"}
-      - run: npm publish --access public
-        working-directory: js
