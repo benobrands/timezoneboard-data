@@ -1,4 +1,4 @@
-# Timezoneboard
+# Timezoneboard - World Time Converter and Holidays Data
 
 Time zone differences, daylight saving time dates, shared working hours and public holidays for JavaScript and TypeScript. Made by [Time Zone Board](https://timezoneboard.com/).
 

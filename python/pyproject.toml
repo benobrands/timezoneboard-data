@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "Timezoneboard"
 version = "1.0.0"
-description = "Time zone differences, daylight saving time dates, shared working hours and public holidays for 250 countries. No dependencies."
+description = "World time converter and public holidays data: time zone differences, daylight saving time dates and shared working hours. No dependencies."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE", "THIRD-PARTY-LICENSES"]

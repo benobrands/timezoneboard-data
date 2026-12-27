@@ -1,7 +1,7 @@
 {
   "name": "timezoneboard",
   "version": "1.0.0",
-  "description": "Time zone differences, daylight saving time dates, shared working hours and public holidays for 250 countries. No dependencies.",
+  "description": "World time converter and public holidays data: time zone differences, daylight saving time dates and shared working hours. No dependencies.",
   "keywords": [
     "timezone",
     "time zone",
