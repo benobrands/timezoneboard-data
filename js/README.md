@@ -1,6 +1,6 @@
 # Timezoneboard - World Time Converter and Holidays Data
 
-Time zone differences, daylight saving time dates, shared working hours and public holidays for JavaScript and TypeScript. Made by [Time Zone Board](https://timezoneboard.com/).
+A time zone converter, meeting planner and public holidays list for JavaScript and TypeScript. Get the time difference between two cities or countries, daylight saving time (DST) dates, shared working hours and public holidays by country for 2026 and 2027. Made by [Time Zone Board](https://timezoneboard.com/), a free world clock and time zone converter.
 
 - **Time difference** between two places at any moment from 2026 to 2037
 - **Clock changes:** every daylight saving time date for 489 time zones, from IANA 2026f
@@ -9,6 +9,8 @@ Time zone differences, daylight saving time dates, shared working hours and publ
 - No dependencies, no account, no network calls
 
 Not on npm yet. Copy this folder into your project, then `npm install ./js`.
+
+## Convert time zones and check public holidays in JavaScript
 
 ```js
 import { difference, nextClockChange, sharedWorkingHours, isHoliday, publicHolidays } from "timezoneboard";
@@ -32,7 +34,7 @@ publicHolidays("ES", 2027)[0].name;                      // "New Year's Day"
 
 `require("timezoneboard")` works too.
 
-## Functions
+## Time zone, daylight saving time and holiday functions
 
 | Function | Gives |
 | --- | --- |
@@ -47,7 +49,7 @@ publicHolidays("ES", 2027)[0].name;                      // "New Year's Day"
 
 Time zones use IANA names such as `Asia/Kolkata`, countries use two-letter codes such as `IN`.
 
-## Why the clock rules are inside
+## Up-to-date time zone rules on every computer
 
 Most code reads time zone rules from the computer it runs on. An old computer has old rules. In 2026, Morocco moved to UTC all year, British Columbia, Alberta and Manitoba stopped changing their clocks, and Cuba kept summer time through the winter. This package carries its own rules, so it gives the same answer everywhere.
 
@@ -58,7 +60,7 @@ Most code reads time zone rules from the computer it runs on. An old computer ha
 - Governments change rules, sometimes with little notice. We check both lists every month. Update the package to get the new ones.
 - Found a mistake? [Tell us on GitHub](https://github.com/benobrands/timezoneboard-data/issues).
 
-## See it online
+## World clock and time zone converter online
 
 - [World clock and time zone converter](https://timezoneboard.com/)
 - [Daylight saving time dates by country](https://timezoneboard.com/clock-changes-2027)

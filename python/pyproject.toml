@@ -5,13 +5,13 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "Timezoneboard"
 version = "1.0.0"
-description = "World time converter and public holidays data: time zone differences, daylight saving time dates and shared working hours. No dependencies."
+description = "World time converter and public holidays data: time difference, daylight saving time dates, working hours and holidays by country. No dependencies."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE", "THIRD-PARTY-LICENSES"]
 requires-python = ">=3.9"
 authors = [{name = "Time Zone Board"}]
-keywords = ["timezone", "time zone", "world clock", "daylight saving time", "dst", "public holidays", "working hours", "meeting planner"]
+keywords = ["timezone", "time zone", "time zone converter", "world clock", "time difference", "daylight saving time", "dst", "public holidays", "holidays", "bank holidays", "working hours", "meeting planner"]
 classifiers = ["Development Status :: 5 - Production/Stable", "Intended Audience :: Developers", "Operating System :: OS Independent", "Programming Language :: Python :: 3", "Topic :: Office/Business :: Scheduling", "Typing :: Typed"]
 
 [project.urls]

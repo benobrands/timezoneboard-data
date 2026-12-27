@@ -1,14 +1,18 @@
 {
   "name": "timezoneboard",
   "version": "1.0.0",
-  "description": "World time converter and public holidays data: time zone differences, daylight saving time dates and shared working hours. No dependencies.",
+  "description": "World time converter and public holidays data: time difference, daylight saving time dates, working hours and holidays by country. No dependencies.",
   "keywords": [
     "timezone",
     "time zone",
+    "time zone converter",
     "world clock",
+    "time difference",
     "daylight saving time",
     "dst",
     "public holidays",
+    "holidays",
+    "bank holidays",
     "working hours",
     "meeting planner"
   ],
