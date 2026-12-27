@@ -1,6 +1,6 @@
 # Timezoneboard - World Time Converter and Holidays Data
 
-A time zone converter, meeting planner and public holidays list for JavaScript and TypeScript. Get the time difference between two cities or countries, daylight saving time (DST) dates, shared working hours and public holidays by country for 2026 and 2027. Made by [Time Zone Board](https://timezoneboard.com/), a free world clock and time zone converter.
+A time zone converter, meeting planner and public holidays list for JavaScript and TypeScript. Get the time difference between two time zones, daylight saving time (DST) dates, shared working hours and public holidays by country for 2026 and 2027. Made by [Time Zone Board](https://timezoneboard.com/), a free world clock and time zone converter.
 
 - **Time difference** between two places at any moment from 2026 to 2037
 - **Clock changes:** every daylight saving time date for 489 time zones, from IANA 2026f
